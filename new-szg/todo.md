@@ -1,0 +1,6 @@
+- fool proof filters inputs (set a matching item from the list if only written by hand and not clicked from list)
+- update db for set progression, bracket step, characterlist for each player, and embed link
+- update character list for display name/code separation in object
+- responsive design
+- filter for either bo3/bo5 or game 5 sets, and maybe for bracket step too
+-

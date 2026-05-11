@@ -1,0 +1,59 @@
+:root {
+  font-family: Avenir, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+
+  --comet: #566276;
+  --pampas: #ebe7e0;
+  --cloudy: #b2b1af;
+  --pigeon-post: #b4cade;
+  --astral: #3578b2;
+  --madison:#0b3668;
+  --mine-shaft: #272727;
+
+  --p-calico-300: #debf8c;
+  --p-calico-500: #c5a063;
+  --p-calico-700: #ac813c;
+  --p-calico-900: #ac813c;
+
+
+  --p-madison-100: #ebe7e0;
+  --p-madison-300: #b2b1af;
+  --p-madison-400: #b4cade;
+  --p-madison-500: #566276;
+  --p-madison-600: #3578b2;
+  --p-madison-700: #EF233C;
+  --p-madison-950: #272727;
+
+  --p-vermillion: #EF233C;
+  --p-graphite: #1D1D1D;
+  --p-whisper: #FDFDFD;
+
+}
+
+#app {
+  text-align: center;
+}
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+
+  }
+  a:hover {
+
+  }
+  button {
+
+  }
+}
